@@ -1,0 +1,66 @@
+{
+  "formato": "zuno-mod-1",
+  "id": "gelo",
+  "nome": "Forma Gelo + Fase Gelada",
+  "autor": "Pedro",
+  "descricao": "Uma transformação de gelo para o Zuno e uma fase de neve.",
+  "formas": {
+    "gelo": {
+      "nome": "Gelo Azul",
+      "cores": [
+        "#bae6fd",
+        "#0284c7",
+        "#ffffff"
+      ],
+      "aura": "#e0f2fe",
+      "top": 1.5,
+      "acc": 1.6,
+      "pulo": 1.2,
+      "inv": 1
+    }
+  },
+  "alterarPersonagens": [
+    {
+      "id": "zuno",
+      "formas": [
+        "dourado",
+        "gelo",
+        "arcoiris",
+        "sombra",
+        "cristal",
+        "armadura",
+        "fera",
+        "turbo"
+      ]
+    }
+  ],
+  "fases": [
+    {
+      "id": "montanha-gelada",
+      "nome": "Montanha Gelada",
+      "desc": "Fase automática feita por mod",
+      "tamanho": 5000,
+      "semente": 42,
+      "truques": [
+        "loop",
+        "molas",
+        "plataformas"
+      ],
+      "chefe": "bolas",
+      "tema": {
+        "ceu": [
+          "#bfdbfe",
+          "#f8fafc"
+        ],
+        "longe": "morros",
+        "corLonge": "#e0f2fe",
+        "meio": "pinheiros",
+        "corMeio": "#1e3a8a",
+        "topo": "#ffffff",
+        "c1": "#93c5fd",
+        "c2": "#60a5fa",
+        "padrao": "xadrez"
+      }
+    }
+  ]
+}

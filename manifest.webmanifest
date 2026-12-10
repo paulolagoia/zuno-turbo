@@ -1,0 +1,16 @@
+{
+ "name": "Zuno Turbo: A Turma da Mata Veloz",
+ "short_name": "Zuno Turbo",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#0b1d3a",
+ "theme_color": "#0b1d3a",
+ "start_url": "./index.html",
+ "icons": [
+  {
+   "src": "icone-180.png",
+   "sizes": "180x180",
+   "type": "image/png"
+  }
+ ]
+}

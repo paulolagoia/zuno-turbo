@@ -1,0 +1,13 @@
+{
+  "formato": "zuno-mod-1",
+  "id": "fisica-turbo",
+  "nome": "Física Turbo",
+  "autor": "Turma da Mata Veloz",
+  "descricao": "Todo mundo corre mais rápido e pula mais alto!",
+  "fisica": {
+    "velocidadeMaxima": 1.5,
+    "aceleracao": 1.6,
+    "pulo": 1.15,
+    "gravidade": 0.2
+  }
+}

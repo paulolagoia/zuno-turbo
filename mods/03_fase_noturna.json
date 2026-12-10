@@ -1,0 +1,137 @@
+{
+  "formato": "zuno-mod-1",
+  "id": "fase-noturna",
+  "nome": "Fase Noturna",
+  "autor": "Turma da Mata Veloz",
+  "descricao": "Adiciona a fase \"Praia da Lua\" e deixa o Bosque Coqueiral de noite.",
+  "paletas": {
+    "z1": {
+      "ceu": [
+        "#0b1030",
+        "#334155"
+      ],
+      "corLonge": "#1e3a5f",
+      "corMeio": "#0f3d2e",
+      "topo": "#15803d"
+    }
+  },
+  "fases": [
+    {
+      "id": "praia-lua",
+      "nome": "Praia da Lua",
+      "desc": "Fase feita por mod!",
+      "chefe": "broca",
+      "gap": "buraco",
+      "tema": {
+        "ceu": [
+          "#0b1030",
+          "#4338ca"
+        ],
+        "longe": "morros",
+        "corLonge": "#312e81",
+        "meio": "coqueiros",
+        "corMeio": "#1e1b4b",
+        "topo": "#fde68a",
+        "c1": "#ca8a04",
+        "c2": "#a16207",
+        "padrao": "listras",
+        "agua": "#6366f1"
+      },
+      "segmentos": [
+        {
+          "t": "reto",
+          "len": 400
+        },
+        {
+          "t": "aneis",
+          "n": 8
+        },
+        {
+          "t": "morro",
+          "len": 400,
+          "h": 50
+        },
+        {
+          "t": "mola"
+        },
+        {
+          "t": "reto",
+          "len": 200
+        },
+        {
+          "t": "inimigo",
+          "tipo": "andador"
+        },
+        {
+          "t": "loop"
+        },
+        {
+          "t": "reto",
+          "len": 300
+        },
+        {
+          "t": "buraco",
+          "len": 110
+        },
+        {
+          "t": "reto",
+          "len": 300
+        },
+        {
+          "t": "monitor",
+          "tipo": "aneis"
+        },
+        {
+          "t": "subida",
+          "len": 300,
+          "h": 60
+        },
+        {
+          "t": "reto",
+          "len": 200
+        },
+        {
+          "t": "checkpoint"
+        },
+        {
+          "t": "plataformas",
+          "len": 400
+        },
+        {
+          "t": "reto",
+          "len": 300
+        },
+        {
+          "t": "inimigo",
+          "tipo": "voador"
+        },
+        {
+          "t": "descida",
+          "len": 300,
+          "h": 60
+        },
+        {
+          "t": "rampa",
+          "len": 180,
+          "h": 70
+        },
+        {
+          "t": "buraco",
+          "len": 90
+        },
+        {
+          "t": "reto",
+          "len": 500
+        },
+        {
+          "t": "aneis",
+          "n": 10
+        },
+        {
+          "t": "reto",
+          "len": 300
+        }
+      ]
+    }
+  ]
+}

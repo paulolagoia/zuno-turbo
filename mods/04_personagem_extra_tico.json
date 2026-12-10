@@ -1,0 +1,35 @@
+{
+  "formato": "zuno-mod-1",
+  "id": "personagem-extra",
+  "nome": "Personagem Extra: Tico",
+  "autor": "Turma da Mata Veloz",
+  "descricao": "Adiciona o Tico, um tucano que voa.",
+  "personagens": [
+    {
+      "id": "tico",
+      "nome": "Tico",
+      "especie": "tucano",
+      "habilidade": "voar",
+      "status": {
+        "velocidade": 5.8,
+        "aceleracao": 0.048,
+        "pulo": 6.4
+      },
+      "cores": [
+        "#111827",
+        "#f97316",
+        "#facc15"
+      ],
+      "desenho": {
+        "costas": "penas",
+        "orelha": "nenhuma",
+        "focinho": "bico",
+        "cauda": "penas",
+        "asas": 1
+      },
+      "formas": [
+        "dourado"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "formato": "zuno-mod-1",
+  "id": "zuno-retro-teste",
+  "nome": "Zuno Retrô (teste)",
+  "autor": "Turma da Mata Veloz",
+  "descricao": "Deixa o Zuno azul-marinho com tênis vermelhos, estilo antigo.",
+  "alterarPersonagens": [
+    {
+      "id": "zuno",
+      "cores": [
+        "#1e40af",
+        "#dc2626",
+        "#16a34a"
+      ],
+      "nome": "Zuno Retrô"
+    }
+  ]
+}
